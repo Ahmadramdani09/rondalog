@@ -34,7 +34,7 @@ Sumber: halaman DoraHacks `dorahacks.io/hackathon/gnome-tavern/detail`
 | Realm Gno asli | Jadi. `rondalog/` |
 | Tes | 7/7 lolos, lint bersih |
 | README | Jadi |
-| Repo publik | Siap push (lihat laporan) |
+| Repo publik | Jadi. github.com/Ahmadramdani09/rondalog |
 | Video demo | Jadi di `demo/` |
 | Deploy Onyx hidup | BELUM. Faucet butuh hCaptcha manusia. RPC Onyx juga timeout dari VM ini. |
 | Submit DoraHacks | Belum. Tap akhir Aram. |
