@@ -1,0 +1,17 @@
+height: 0
+data: # Kos Melati
+
+Location: Bekasi, Gate 2
+
+Owner: `g1rsrfd75tm69594270rn7pre7wzw6u9sskyf92u` - Created at height 3
+
+## Guards
+
+- Dimas (`g1rsrfd75tm69594270rn7pre7wzw6u9sskyf92u`)
+
+## Log (newest first)
+
+- #3 [HANDOVER] Dimas @height 11: Keys in drawer, room 7 quiet since 03.10
+- #2 [INCIDENT medium] Dimas @height 7: Knocking from locked room 7 at 02.47 -> RESOLVED: Checked with owner, all clear
+- #1 [CHECK-IN] Dimas @height 5: On duty, gate locked, all quiet
+

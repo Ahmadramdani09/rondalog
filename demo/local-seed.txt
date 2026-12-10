@@ -1,0 +1,19 @@
+== CreatePost Kos Melati Bekasi, Gate 2 Dimas
+(1 int)
+OK!
+HEIGHT:     3
+== CheckIn 1 On duty, gate locked, all quiet
+(1 int)
+OK!
+HEIGHT:     5
+== Report 1 2 Knocking from locked room 7 at 02.47
+(2 int)
+OK!
+HEIGHT:     7
+== Resolve 2 Checked with owner, all clear
+OK!
+HEIGHT:     9
+== Handover 1 Keys in drawer, room 7 quiet since 03.10
+(3 int)
+OK!
+HEIGHT:     11
